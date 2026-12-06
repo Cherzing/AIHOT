@@ -32,6 +32,25 @@ function reasoningTokensFromEnv(value: string | undefined): number | undefined {
   return Number(value);
 }
 
+/** Extra request headers, as JSON. Some gateways (OpenCode Go) reject calls without a session header. */
+function headersFromEnv(value: string | undefined): Record<string, string> {
+  if (!value) return {};
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(value);
+  } catch {
+    throw new Error("LLM_EXTRA_HEADERS must be a JSON object of header name to string");
+  }
+  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+    throw new Error("LLM_EXTRA_HEADERS must be a JSON object of header name to string");
+  }
+  const headers: Record<string, string> = {};
+  for (const [name, v] of Object.entries(parsed as Record<string, unknown>)) {
+    if (typeof v === "string") headers[name.toLowerCase()] = v;
+  }
+  return headers;
+}
+
 export const MODELS: Record<string, ModelSpec> = {
   // Read from the environment at call time.
   default: {
@@ -203,7 +222,7 @@ async function chatOnce<S extends z.ZodType>(opts: ChatJsonOptions<S>, circuit =
       try {
         res = await fetch(`${baseUrl.replace(/\/$/, "")}/chat/completions`, {
           method: "POST",
-          headers: { "content-type": "application/json", authorization: `Bearer ${apiKey}` },
+          headers: { "content-type": "application/json", authorization: `Bearer ${apiKey}`, ...headersFromEnv(process.env.LLM_EXTRA_HEADERS) },
           body: JSON.stringify(body),
           signal: AbortSignal.timeout(timeoutMs),
         });

@@ -41,9 +41,11 @@ env:
   ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
   SESSION_SECRET: ${{ secrets.SESSION_SECRET }}
   IMG_PROXY_SIGN_SECRET: ${{ secrets.IMG_PROXY_SIGN_SECRET }}
-  LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+  # OpenCode Go 套餐的 OpenAI 兼容入口。网关要求带 x-opencode-session 头，见 LLM_EXTRA_HEADERS。
+  LLM_BASE_URL: https://opencode.ai/inference/go/openai/v1
+  LLM_MODEL: glm-5.3-flash
+  LLM_EXTRA_HEADERS: '{"x-opencode-session":"aihot-static"}'
   LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-  LLM_MODEL: ${{ secrets.LLM_MODEL }}
   EMBEDDING_BASE_URL: ${{ secrets.EMBEDDING_BASE_URL }}
   EMBEDDING_API_KEY: ${{ secrets.EMBEDDING_API_KEY }}
   EMBEDDING_MODEL: ${{ secrets.EMBEDDING_MODEL }}
