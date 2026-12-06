@@ -38,6 +38,19 @@ if (!BASE) {
   process.exit(1);
 }
 
+// 站点可能挂在子路径下（GitHub Pages 的项目站是 https://用户.github.io/仓库名），
+// 所有站内绝对路径都要带上这段前缀。
+const BASE_PATH = (() => {
+  const p = new URL(BASE).pathname.replace(/\/+$/, "");
+  return p === "/" ? "" : p;
+})();
+
+function withBase(p) {
+  if (!BASE_PATH || !p.startsWith("/")) return p;
+  if (p === BASE_PATH || p.startsWith(`${BASE_PATH}/`)) return p;
+  return BASE_PATH + p;
+}
+
 /** 要抓的页面路径。admin、feed、api、feedback、starred 都不抓。 */
 const PAGE_RE = /^\/(?:all|hot|daily|weekly|monthly|topics|items|story|about|changelog|more|agent)(?:\/|$)/;
 
@@ -208,11 +221,15 @@ function rewriteHtml(html) {
     const page = u.searchParams.get("page");
     const key = page && u.pathname === "/all" ? `/all?page=${page}` : u.pathname.replace(/\/+$/, "") || "/";
     const hit = pages.get(key) || byPath.get(key);
-    if (hit) return `${open}${hit.pub}${close}`;
+    if (hit) return `${open}${withBase(hit.pub)}${close}`;
     // 没抓到的筛选链接（?category=… 之类）退回列表页，别给读者一个 404。
-    if (u.pathname === "/all") return `${open}/all${close}`;
-    return whole;
+    if (u.pathname === "/all") return `${open}${withBase("/all")}${close}`;
+    // 其余站内绝对路径（/assets/…、/feed.xml、/icon.png 等）同样要带子路径前缀。
+    return `${open}${withBase(u.pathname)}${close}`;
   });
+
+  // 5) src 同理，只处理站内绝对路径（图片已经被还原成原站地址，不受影响）。
+  html = html.replace(/(\ssrc=")(\/[^"]*)(")/g, (whole, open, src, close) => `${open}${withBase(src)}${close}`);
 
   // 4) 去掉客户端 hydration 的模块脚本和预加载。
   html = html.replace(/<script\b[^>]*\btype="module"[^>]*>[\s\S]*?<\/script>/gi, "");
