@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>MyHOT — 全部 AI 动态</title>
+    <link>https://cherzing.github.io/AIHOT/all</link>
+    <description>最近 7 天发布的 AI 动态，按发布时间倒序，已过滤重复和低价值内容。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://cherzing.github.io/AIHOT/feed/all.xml" rel="self" type="application/rss+xml" />
+    <ttl>30</ttl>
+    <generator>MyHOT (https://cherzing.github.io/AIHOT/agent)</generator>
+    <item>
+      <title><![CDATA[swyx 提出 AI Systems Engineering：用四类约束定位 AI 工程瓶颈]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/d3p6py2c78ilcs5f6slr7qxnj</link>
+      <description><![CDATA[<p>swyx 发布其在 NeurIPS 2026 AI Engineer Sydney 主题演讲的文章版，提出 AI Systems Engineering 概念，将“用不了 AI”的原因归纳为四类约束：Intelligence-bound、Efficiency-bound、Context-bound、Throughput-bound。</p>
+<p>🔗 <a href="https://latent.space/p/aisys/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/d3p6py2c78ilcs5f6slr7qxnj">https://cherzing.github.io/AIHOT/items/d3p6py2c78ilcs5f6slr7qxnj</a></p>]]></description>
+      <category>观点</category>
+      <pubDate>Sun, 06 Dec 2026 21:52:58 GMT</pubDate>
+      <guid isPermaLink="false">d3p6py2c78ilcs5f6slr7qxnj</guid>
+      <author>noreply@127.0.0.1 (Latent Space)</author>
+    </item>
+    <item>
+      <title><![CDATA[vibe-coding 创业公司 Anything 关停 AI 应用构建器，估值 1 亿美元一年后转向]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/y15he5e3a979w7gb58eq53xe2</link>
+      <description><![CDATA[<p>旧金山 vibe-coding 创业公司 Anything 宣布关停其 AI 应用构建器，12 月 11 日停用应用编辑器，2027 年 1 月 4 日停止托管服务，用户须在 3 月 4 日前导出项目，否则代码和数据库将被永久删除。</p>
+<p>🔗 <a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/y15he5e3a979w7gb58eq53xe2">https://cherzing.github.io/AIHOT/items/y15he5e3a979w7gb58eq53xe2</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sun, 06 Dec 2026 21:42:49 GMT</pubDate>
+      <guid isPermaLink="false">y15he5e3a979w7gb58eq53xe2</guid>
+      <author>noreply@127.0.0.1 (TechCrunch · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[苹果或为 AI 智能体打造一个 App Store]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/qc3kd1v6ab1mg41wbdavwssuj</link>
+      <description><![CDATA[<p>据 Bloomberg 的 Mark Gurman 报道，苹果可能为 AI 智能体打造类似 App Store 的分发模式，让每个应用自带可供 Siri 调用的智能体，同时苹果正推进把 Siri 改造成可接入第三方服务的 agentic AI 聊天机器人。</p>
+<p>🔗 <a href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/qc3kd1v6ab1mg41wbdavwssuj">https://cherzing.github.io/AIHOT/items/qc3kd1v6ab1mg41wbdavwssuj</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sun, 06 Dec 2026 19:11:59 GMT</pubDate>
+      <guid isPermaLink="false">qc3kd1v6ab1mg41wbdavwssuj</guid>
+      <author>noreply@127.0.0.1 (The Verge · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[Hinton 自述为何误判 AI 将取代放射科医生]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/mgskahxy6ri5fjxdtbnlo764q</link>
+      <description><![CDATA[<p>Geoffrey Hinton 在 TED 访谈中解释了 2016 年“AI 将取代放射科医生”预测的由来：他仅以一位前博士生为样本，且该说法最初只是在其妻子接受癌症治疗的医院演讲中半开玩笑地随口说出。</p>
+<p>🔗 <a href="https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/mgskahxy6ri5fjxdtbnlo764q">https://cherzing.github.io/AIHOT/items/mgskahxy6ri5fjxdtbnlo764q</a></p>]]></description>
+      <category>观点</category>
+      <pubDate>Sun, 06 Dec 2026 17:34:57 GMT</pubDate>
+      <guid isPermaLink="false">mgskahxy6ri5fjxdtbnlo764q</guid>
+      <author>noreply@127.0.0.1 (The Decoder)</author>
+    </item>
+    <item>
+      <title><![CDATA[Pangram CEO 承认其 AI 检测工具并非“万无一失”]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/mvjwr5wcadh08ihi34gt3p5qc</link>
+      <description><![CDATA[<p>AI 检测工具 Pangram 的 CEO Max Spero 在 X 上回应程序员 Eric S. Raymond 的“骗局”指责，称不应把 Pangram 当作“万无一失”，纯人写文本可 100% 判为人类，但纯 AI 文本未必得 100% AI 分，混合文本（AI 初稿加人工编辑）是当前最大改进方向。</p>
+<p>🔗 <a href="https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/mvjwr5wcadh08ihi34gt3p5qc">https://cherzing.github.io/AIHOT/items/mvjwr5wcadh08ihi34gt3p5qc</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sun, 06 Dec 2026 16:32:36 GMT</pubDate>
+      <guid isPermaLink="false">mvjwr5wcadh08ihi34gt3p5qc</guid>
+      <author>noreply@127.0.0.1 (TechCrunch · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[YouTube 将完全 AI 生成的音乐排除出订阅分成，并推出歌声 likeness 检测工具]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/xwjrl3onx4eb22kzvz9nzqr5w</link>
+      <description><![CDATA[<p>YouTube 宣布将完全 AI 生成的音乐从订阅分成中排除，并推出针对歌声的 AI likeness 检测工具，帮助选择加入的艺术家标记并下架模仿其歌声的内容。</p>
+<p>🔗 <a href="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/xwjrl3onx4eb22kzvz9nzqr5w">https://cherzing.github.io/AIHOT/items/xwjrl3onx4eb22kzvz9nzqr5w</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sun, 06 Dec 2026 16:21:15 GMT</pubDate>
+      <guid isPermaLink="false">xwjrl3onx4eb22kzvz9nzqr5w</guid>
+      <author>noreply@127.0.0.1 (The Verge · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic 分析 2026 中期选举期间 Claude.ai 政治对话：覆盖越少的竞选用户越求投票建议]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/e09y9bjbnojq7krffqja0ywfo</link>
+      <description><![CDATA[<p>Anthropic 发布对 2026 中期选举期间 Claude.ai 对话的分析，选举日约 10% 的美国对话涉及政治，约 21% 的活跃美国用户至少有一次政治对话。</p>
+<p>🔗 <a href="https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/e09y9bjbnojq7krffqja0ywfo">https://cherzing.github.io/AIHOT/items/e09y9bjbnojq7krffqja0ywfo</a></p>]]></description>
+      <category>论文</category>
+      <pubDate>Sun, 06 Dec 2026 14:01:43 GMT</pubDate>
+      <guid isPermaLink="false">e09y9bjbnojq7krffqja0ywfo</guid>
+      <author>noreply@127.0.0.1 (The Decoder)</author>
+    </item>
+    <item>
+      <title><![CDATA[Clay 数学研究所称黎曼猜想证明具重大历史意义，但需人类理解后才发百万美元奖金]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/o1qidel9eeoleluzvwrx4mjqa</link>
+      <description><![CDATA[<p>Clay 数学研究所回应 Anthropic 数学家 Levent Alpöge 已通过形式化验证的黎曼猜想证明，称其为具有重大历史意义的时刻，但仅形式化验证不足以获得 100 万美元千禧年大奖。</p>
+<p>🔗 <a href="https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/o1qidel9eeoleluzvwrx4mjqa">https://cherzing.github.io/AIHOT/items/o1qidel9eeoleluzvwrx4mjqa</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sun, 06 Dec 2026 13:00:23 GMT</pubDate>
+      <guid isPermaLink="false">o1qidel9eeoleluzvwrx4mjqa</guid>
+      <author>noreply@127.0.0.1 (The Decoder)</author>
+    </item>
+    <item>
+      <title><![CDATA[Pangram CEO 自承 AI 检测器误判率高，混合文本准确率仅 65.17%]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/zhr23kfq0m9kg0vcbrawdgrod</link>
+      <description><![CDATA[<p>Pangram CEO Max Spero 在 X 上表示，很多人高估了其 AI 检测器的准确性：全人类文本误报率约万分之一，全 AI 文本错误率低于 2%，但混合文本只有 65.17% 被正确识别为混合，近 28% 被误判为人类写作，约 7% 被误判为全 AI 生成。</p>
+<p>🔗 <a href="https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/zhr23kfq0m9kg0vcbrawdgrod">https://cherzing.github.io/AIHOT/items/zhr23kfq0m9kg0vcbrawdgrod</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sun, 06 Dec 2026 11:44:43 GMT</pubDate>
+      <guid isPermaLink="false">zhr23kfq0m9kg0vcbrawdgrod</guid>
+      <author>noreply@127.0.0.1 (The Decoder)</author>
+    </item>
+    <item>
+      <title><![CDATA[斯坦福研究：AI 模型或正走向柏拉图式的共享事实世界]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/peutijb8qoi9ozunmw612o3lv</link>
+      <description><![CDATA[<p>斯坦福研究人员在不重新训练模型的情况下，将一个语言模型的内部激活信号迁移到另一个模型，未来或能让 AI 模型共享知识、互相回忆事实。实验覆盖 8 个模型族的 12 个模型，参数规模从 1.5B 到 27B。目前这仍属基础研究。</p>
+<p>🔗 <a href="https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/peutijb8qoi9ozunmw612o3lv">https://cherzing.github.io/AIHOT/items/peutijb8qoi9ozunmw612o3lv</a></p>]]></description>
+      <category>论文</category>
+      <pubDate>Sun, 06 Dec 2026 11:10:17 GMT</pubDate>
+      <guid isPermaLink="false">peutijb8qoi9ozunmw612o3lv</guid>
+      <author>noreply@127.0.0.1 (The Decoder)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI 称其模型证明光滑四维庞加莱猜想不成立，尚待独立评审]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/e0ik4i7wmo04g3n2sqdlyjhx7</link>
+      <description><![CDATA[<p>OpenAI 宣称其 AI 模型推翻了光滑四维庞加莱猜想，并于 12 月 4 日发布六份手稿，包括 alphaXiv 上的预印本。</p>
+<p>🔗 <a href="https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/e0ik4i7wmo04g3n2sqdlyjhx7">https://cherzing.github.io/AIHOT/items/e0ik4i7wmo04g3n2sqdlyjhx7</a></p>]]></description>
+      <category>论文</category>
+      <pubDate>Sun, 06 Dec 2026 09:57:43 GMT</pubDate>
+      <guid isPermaLink="false">e0ik4i7wmo04g3n2sqdlyjhx7</guid>
+      <author>noreply@127.0.0.1 (The Decoder)</author>
+    </item>
+    <item>
+      <title><![CDATA[Ai2 用 17.52 美元模拟搜索环境训练出 DR Tulu 2，多项测试超过更大开源研究智能体]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/xagr5jmzrot3hpshwu3bcx0ss</link>
+      <description><![CDATA[<p>Ai2 发布 DR Tulu 2，一个 4B 参数的研究智能体，在 10 项研究测试中的 9 项超过其他开源研究智能体，包括 30B 参数的 Tongyi DeepResearch。</p>
+<p>🔗 <a href="https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/xagr5jmzrot3hpshwu3bcx0ss">https://cherzing.github.io/AIHOT/items/xagr5jmzrot3hpshwu3bcx0ss</a></p>]]></description>
+      <category>论文</category>
+      <pubDate>Sun, 06 Dec 2026 09:47:05 GMT</pubDate>
+      <guid isPermaLink="false">xagr5jmzrot3hpshwu3bcx0ss</guid>
+      <author>noreply@127.0.0.1 (The Decoder)</author>
+    </item>
+    <item>
+      <title><![CDATA[Latent Space 携手 alphaXiv 预览 NeurIPS 2026 年度百大论文]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/tq5svktn3hyb95y61uzno4yyk</link>
+      <description><![CDATA[<p>Latent Space 与 alphaXiv 团队对话，从 alphaXiv 的 2026 年度百大论文索引中筛选出四篇值得精读的论文。入选包括 Recursive Language Models、Finetuning with Sampling、LeJEPA 和 MiMo-V2.6，并覆盖 DFlash、DeepSeek-V4.1-Flash、π₀.₇ 等论文。</p>
+<p>🔗 <a href="https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/tq5svktn3hyb95y61uzno4yyk">https://cherzing.github.io/AIHOT/items/tq5svktn3hyb95y61uzno4yyk</a></p>]]></description>
+      <category>论文</category>
+      <pubDate>Sun, 06 Dec 2026 05:37:01 GMT</pubDate>
+      <guid isPermaLink="false">tq5svktn3hyb95y61uzno4yyk</guid>
+      <author>noreply@127.0.0.1 (Latent Space)</author>
+    </item>
+    <item>
+      <title><![CDATA[Simon Willison 演示 Datasette Agent 分析 SQLite 数据]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/e72i93ichrqyyy3q7p9vvfle4</link>
+      <description><![CDATA[<p>Simon Willison 发布视频演示 Datasette Agent，这个 AI 助手可帮助分析和探索 SQLite 数据库中的数据。演示还展示了与 Datasette Charts 的集成，包括让智能体为图表添加标注以解释数据缺口；视频使用 agent.datasette.io 预览实例录制，可用 GitHub 登录试用。</p>
+<p>🔗 <a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/e72i93ichrqyyy3q7p9vvfle4">https://cherzing.github.io/AIHOT/items/e72i93ichrqyyy3q7p9vvfle4</a></p>]]></description>
+      <category>AI 产品</category>
+      <pubDate>Sat, 05 Dec 2026 23:57:34 GMT</pubDate>
+      <guid isPermaLink="false">e72i93ichrqyyy3q7p9vvfle4</guid>
+      <author>noreply@127.0.0.1 (Simon Willison)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI 与 Anthropic 联合声明称新发现的密码学弱点不构成即时威胁]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/gvmcqyg2cykfxjue3mwbi9frt</link>
+      <description><![CDATA[<p>OpenAI 与 Anthropic 发布联合声明，称两家研究人员分别发现保护互联网的部分密码学存在弱点，但这些弱点源于底层数学、一直存在，不构成对公众的即时威胁。</p>
+<p>🔗 <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/gvmcqyg2cykfxjue3mwbi9frt">https://cherzing.github.io/AIHOT/items/gvmcqyg2cykfxjue3mwbi9frt</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 20:22:40 GMT</pubDate>
+      <guid isPermaLink="false">gvmcqyg2cykfxjue3mwbi9frt</guid>
+      <author>noreply@127.0.0.1 (TechCrunch · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI 与 Anthropic 确认未发布模型发现互联网加密弱点，提前至2027年上半年迁移后量子标准]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/lt683w1jcj90b9mh2w2dn307v</link>
+      <description><![CDATA[<p>OpenAI 和 Anthropic 联合确认，双方研究人员独立使用未发布的 AI 模型发现了互联网加密算法中的数学弱点，但未公布受影响算法。两家公司已提前计划，预计在2027年上半年切换到 NIST 后量子标准，关键系统会更早切换；同时限制相关结果的访问并加强最先进模型的安全管控。</p>
+<p>🔗 <a href="https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/lt683w1jcj90b9mh2w2dn307v">https://cherzing.github.io/AIHOT/items/lt683w1jcj90b9mh2w2dn307v</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 20:04:56 GMT</pubDate>
+      <guid isPermaLink="false">lt683w1jcj90b9mh2w2dn307v</guid>
+      <author>noreply@127.0.0.1 (The Decoder)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI 与 Anthropic 联合声明称在互联网密码学中发现弱点]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/ylskw5jump55q2l6oeft0old4</link>
+      <description><![CDATA[<p>OpenAI 与 Anthropic 发布联合声明，称两家在测试未发布模型时分别发现现有互联网密码学的弱点，问题源于底层数学且一直存在，已向美国政府披露，并确认自己就是 NSA 12 月 2 日公告中建议加快向后量子密码标准过渡的“前沿 AI 公司”。</p>
+<p>🔗 <a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/ylskw5jump55q2l6oeft0old4">https://cherzing.github.io/AIHOT/items/ylskw5jump55q2l6oeft0old4</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 19:49:32 GMT</pubDate>
+      <guid isPermaLink="false">ylskw5jump55q2l6oeft0old4</guid>
+      <author>noreply@127.0.0.1 (The Verge · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[YouTube 将完全 AI 生成的音乐排除出订阅分成]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/zt4hgcm7q5v2sg7gnjjps583a</link>
+      <description><![CDATA[<p>YouTube 宣布在向艺术家支付订阅收入时排除完全由 AI 生成的音乐，但不会从平台下架 AI 音乐，也未提及切断广告收入。公司同时推出工具，让艺术家扫描 YouTube 上疑似使用其声音 AI 模拟的歌曲并申请移除，并继续在推荐中优先呈现人类制作的高质量音乐。</p>
+<p>🔗 <a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/zt4hgcm7q5v2sg7gnjjps583a">https://cherzing.github.io/AIHOT/items/zt4hgcm7q5v2sg7gnjjps583a</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 18:51:03 GMT</pubDate>
+      <guid isPermaLink="false">zt4hgcm7q5v2sg7gnjjps583a</guid>
+      <author>noreply@127.0.0.1 (TechCrunch · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI 与 Anthropic 联合声明：测试未发布模型时发现互联网密码学弱点]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/ium6rw5lhkpnsh9nr8e5vmd6i</link>
+      <description><![CDATA[<p>OpenAI 与 Anthropic 发布联合声明，称近月来两家在测试未发布模型时分别发现保护互联网的部分密码学存在弱点，弱点源于底层数学且一直存在。声明称这些发现不影响 NIST 的后量子密码标准，也不对公众构成直接威胁，并支持政府加快向后量子密码迁移，同时表示与 Anthropic 近期关于格密码的论文无关。</p>
+<p>🔗 <a href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/ium6rw5lhkpnsh9nr8e5vmd6i">https://cherzing.github.io/AIHOT/items/ium6rw5lhkpnsh9nr8e5vmd6i</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 18:13:53 GMT</pubDate>
+      <guid isPermaLink="false">ium6rw5lhkpnsh9nr8e5vmd6i</guid>
+      <author>noreply@127.0.0.1 (Simon Willison)</author>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic 和 OpenAI 封锁蒸馏后，中国开发者转向 Google Gemini 4]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/m6f1xqsrnvy37fw7e0m25a7mr</link>
+      <description><![CDATA[<p>The Information 消息称，Anthropic 和 OpenAI 收紧蒸馏防护后，中国开发者转向 Google 新的 Gemini 4 Carbon 和 Gemini 4 Neon 模型进行蒸馏。</p>
+<p>🔗 <a href="https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/m6f1xqsrnvy37fw7e0m25a7mr">https://cherzing.github.io/AIHOT/items/m6f1xqsrnvy37fw7e0m25a7mr</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 16:07:52 GMT</pubDate>
+      <guid isPermaLink="false">m6f1xqsrnvy37fw7e0m25a7mr</guid>
+      <author>noreply@127.0.0.1 (The Decoder)</author>
+    </item>
+    <item>
+      <title><![CDATA[DoorDash 确认黑客使用 AI 工具入侵，波及美加澳新四国用户数据]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/xyrk10a36wzb8t4qv99vn3vpy</link>
+      <description><![CDATA[<p>DoorDash 确认发生一起安全事件，黑客使用 AI 工具获取用户数据，泄露内容包括姓名、邮箱、电话和配送地址，但不涉及支付、银行信息或密码。公司于 2026 年 11 月发现攻击并封堵漏洞，攻击者在 10 月 22 日至 11 月 25 日期间探测其系统，部分配送员的完单数据和推荐奖励数据也被泄露。</p>
+<p>🔗 <a href="https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/xyrk10a36wzb8t4qv99vn3vpy">https://cherzing.github.io/AIHOT/items/xyrk10a36wzb8t4qv99vn3vpy</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 15:36:48 GMT</pubDate>
+      <guid isPermaLink="false">xyrk10a36wzb8t4qv99vn3vpy</guid>
+      <author>noreply@127.0.0.1 (The Decoder)</author>
+    </item>
+    <item>
+      <title><![CDATA[Odyssey CEO Oliver Cameron 谈世界模型如何训练机器人]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/tusnbww87q74iuvlrcq86n3rg</link>
+      <description><![CDATA[<p>The Verge Decoder 播客在 AWS re:Invent 现场访谈 Odyssey CEO Oliver Cameron，他认为无人驾驶等传统机器人路线过于狭窄，用海量视频训练的世界模型可成为通用物理智能，放入汽车、人形机器人或无人机等任意载体。</p>
+<p>🔗 <a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/tusnbww87q74iuvlrcq86n3rg">https://cherzing.github.io/AIHOT/items/tusnbww87q74iuvlrcq86n3rg</a></p>]]></description>
+      <category>观点</category>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="false">tusnbww87q74iuvlrcq86n3rg</guid>
+      <author>noreply@127.0.0.1 (The Verge · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[YouTube 将完全 AI 生成歌曲排除出音乐订阅分成，并上线歌手声音模仿检测工具]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/lp40ymy6uyynd366vmhvsiaov</link>
+      <description><![CDATA[<p>YouTube 宣布将完全由 AI 生成的歌曲排除出音乐订阅分成，让更多收益流向人类艺术家，Universal Music Group 对此表示欢迎。YouTube 同时上线自动扫描工具，检测模仿参与艺术家歌声的 AI 内容，匹配后艺术家可要求下架或保留视频；平台还将降低低质量 AI 曲目在推荐中的权重，并对大量使用 AI 制作的歌曲加标签。</p>
+<p>🔗 <a href="https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/lp40ymy6uyynd366vmhvsiaov">https://cherzing.github.io/AIHOT/items/lp40ymy6uyynd366vmhvsiaov</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 14:01:59 GMT</pubDate>
+      <guid isPermaLink="false">lp40ymy6uyynd366vmhvsiaov</guid>
+      <author>noreply@127.0.0.1 (The Decoder)</author>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic 与 OpenAI 合作探讨如何判断新模型是否过快变得过于强大]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/q1ecnlqnyv5jw7nakbk44dyvw</link>
+      <description><![CDATA[<p>Anthropic 与 OpenAI 正在讨论为日益强大的 AI 模型设定共同限制。Anthropic 首席科学家 Jared Kaplan 在新博客文章中首次公开公司内部预训练 loss 曲线，该指标衡量模型对预训练中未见代码的下一个 token 的预测能力。Anthropic 同时提醒不要仅用这一指标衡量模型进展。</p>
+<p>🔗 <a href="https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/q1ecnlqnyv5jw7nakbk44dyvw">https://cherzing.github.io/AIHOT/items/q1ecnlqnyv5jw7nakbk44dyvw</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 13:32:45 GMT</pubDate>
+      <guid isPermaLink="false">q1ecnlqnyv5jw7nakbk44dyvw</guid>
+      <author>noreply@127.0.0.1 (The Decoder)</author>
+    </item>
+    <item>
+      <title><![CDATA[Berkeley AI Research 发布专家验证基准 FantasticML：48 个 ML 研究任务上智能体超越人类 SOTA]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/luz1a8w0n660thgubydwnao72</link>
+      <description><![CDATA[<p>Berkeley AI Research 发布 FantasticML，一个由领域专家深度参与的基准，包含 48 个处于 2026 年 ML 研究前沿的任务，每个任务复现中位 10 个竞争方法并在多个设置下评测，验证单个任务最慢参考方法平均约需 23 H100 小时。</p>
+<p>🔗 <a href="https://bair.berkeley.edu/blog/2026/12/05/fantasticml/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/luz1a8w0n660thgubydwnao72">https://cherzing.github.io/AIHOT/items/luz1a8w0n660thgubydwnao72</a></p>]]></description>
+      <category>论文</category>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
+      <guid isPermaLink="false">luz1a8w0n660thgubydwnao72</guid>
+      <author>noreply@127.0.0.1 (Berkeley AI Research)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI 与 Anthropic 联合声明：测试未发布模型时发现互联网密码学弱点]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/c3kiuhr55ou8x9wigybvqgyhy</link>
+      <description><![CDATA[<p>OpenAI 与 Anthropic 发表联合声明，称近月测试未发布模型时各自独立发现了一些保护互联网的密码学弱点，弱点源于底层数学且一直存在，不影响 NIST 后量子标准，也不对公众构成直接威胁。</p>
+<p>🔗 <a href="https://openai.com/index/joint-statement-recent-advances-cryptography">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/c3kiuhr55ou8x9wigybvqgyhy">https://cherzing.github.io/AIHOT/items/c3kiuhr55ou8x9wigybvqgyhy</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 GMT</pubDate>
+      <guid isPermaLink="false">c3kiuhr55ou8x9wigybvqgyhy</guid>
+      <author>noreply@127.0.0.1 (OpenAI News)</author>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic 公布预训练损失曲线，加入 OpenAI 与 MAI 的对比]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/qdlb4izpweh7v1jzbbnid9pbf</link>
+      <description><![CDATA[<p>Jared Kaplan 发布了 Anthropic 从 Claude 1 到三个未发布内部模型的预训练损失曲线，回应了两周前 OpenAI 曲线引发的对比。Anthropic 使用自己的代码库测得曲线，与 MAI 的曲线不能放在同一尺度，但&quot;足够接近&quot;。</p>
+<p>🔗 <a href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/qdlb4izpweh7v1jzbbnid9pbf">https://cherzing.github.io/AIHOT/items/qdlb4izpweh7v1jzbbnid9pbf</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 02:53:58 GMT</pubDate>
+      <guid isPermaLink="false">qdlb4izpweh7v1jzbbnid9pbf</guid>
+      <author>noreply@127.0.0.1 (Latent Space)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI 年化收入据报停在约 500 亿美元，增长不及预期]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/ec70jtb2fqynj3pi9wxsts0yi</link>
+      <description><![CDATA[<p>据 WSJ 报道，OpenAI 截至 11 月底的年化收入约 500 亿美元，与两个月前基本持平，季度增长不及预期。GPT-6.2 上线时计费错误导致多数用户被错误折扣，修复后用户在 GPT-6.2 Astra 和 Sol 上将更快达到用量上限。</p>
+<p>🔗 <a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/ec70jtb2fqynj3pi9wxsts0yi">https://cherzing.github.io/AIHOT/items/ec70jtb2fqynj3pi9wxsts0yi</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Sat, 05 Dec 2026 00:14:47 GMT</pubDate>
+      <guid isPermaLink="false">ec70jtb2fqynj3pi9wxsts0yi</guid>
+      <author>noreply@127.0.0.1 (TechCrunch · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[Apollo Research 称 OpenAI 限制独立安全评估的访问范围]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/basa960ix99p3bqathf6kqo4a</link>
+      <description><![CDATA[<p>Apollo Research 研究负责人 Alex Meinke 称 OpenAI 将其评估范围解释为仅覆盖一个模型训练的一部分，外部安全组织 Nightingale 认为该访问不足以支撑可信评估。OpenAI 研究负责人 Mark Chen 回应称这是对初始访问安排的误述，评估对象是 GPT-next 的完整 RL 训练谱系，并提供了文档、checkpoint 抽样、训练记录和监控访问。</p>
+<p>🔗 <a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/basa960ix99p3bqathf6kqo4a">https://cherzing.github.io/AIHOT/items/basa960ix99p3bqathf6kqo4a</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Fri, 04 Dec 2026 21:02:42 GMT</pubDate>
+      <guid isPermaLink="false">basa960ix99p3bqathf6kqo4a</guid>
+      <author>noreply@127.0.0.1 (TechCrunch · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[人形机器人初创公司 Foundation 因联合创始人被解雇、发薪中断而濒临崩盘]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/arsd42q1affcna7mgdmoovp8d</link>
+      <description><![CDATA[<p>人形机器人初创公司 Foundation 在联合创始人被解雇、多次错过发薪后陷入崩盘危机，其 Phantom MK-1 人形机器人除宣传短片外几乎没有任何公开性能证据，全球也尚无人形机器人实际投入军事部署的记录。公司正寄望于韩国 Base Group 可能提供的 1.5 亿美元资金纾困；与此同时，中国在第 16 届中国国际航空航天博览会上演示了一款仍需人工遥控的人形机器人战士。</p>
+<p>🔗 <a href="https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/arsd42q1affcna7mgdmoovp8d">https://cherzing.github.io/AIHOT/items/arsd42q1affcna7mgdmoovp8d</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Fri, 04 Dec 2026 20:37:49 GMT</pubDate>
+      <guid isPermaLink="false">arsd42q1affcna7mgdmoovp8d</guid>
+      <author>noreply@127.0.0.1 (Ars Technica · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[Latent Space 访谈 Ode 团队：Anthropic 15 亿美元押注 AI 服务业务]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/bz6chc4qx4yvy9hkr9mf9p6k1</link>
+      <description><![CDATA[<p>Latent Space 播客访谈 Ode 的 CTO Eddie Siegel 和工程师 Hugh Wimberly，讲述其前身 Fractional AI 如何在私募股权圈靠超额交付走红，并于 7 月在 Anthropic、Blackstone、Hellman &amp; Friedman 等投资方合计 15 亿美元支持下成立合资公司 Ode。</p>
+<p>🔗 <a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/bz6chc4qx4yvy9hkr9mf9p6k1">https://cherzing.github.io/AIHOT/items/bz6chc4qx4yvy9hkr9mf9p6k1</a></p>]]></description>
+      <category>观点</category>
+      <pubDate>Fri, 04 Dec 2026 19:48:56 GMT</pubDate>
+      <guid isPermaLink="false">bz6chc4qx4yvy9hkr9mf9p6k1</guid>
+      <author>noreply@127.0.0.1 (Latent Space)</author>
+    </item>
+    <item>
+      <title><![CDATA[Trump 在黄仁勋参议院听证后表态力挺，称不想失去 Babe Ruth]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/ma6go8vf8hh9ewd1jlml8nc2m</link>
+      <description><![CDATA[<p>黄仁勋在参议院银行委员会接受两天质询后，Trump 周五对记者表示听证中没有任何犯罪行为，并称不想失去 Babe Ruth。此前一天他曾对《纽约时报》称共和党人想怎么质询就怎么质询，引发其与黄仁勋疏远的猜测。</p>
+<p>🔗 <a href="https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/ma6go8vf8hh9ewd1jlml8nc2m">https://cherzing.github.io/AIHOT/items/ma6go8vf8hh9ewd1jlml8nc2m</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Fri, 04 Dec 2026 18:45:03 GMT</pubDate>
+      <guid isPermaLink="false">ma6go8vf8hh9ewd1jlml8nc2m</guid>
+      <author>noreply@127.0.0.1 (The Verge · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[Artificial Analysis 联合创始人详解 Intelligence Index v5 如何重建 AI 排行榜]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/asbzsu207oc5dbczy6gewz3rx</link>
+      <description><![CDATA[<p>Latent Space 播客再次对话 Artificial Analysis 联合创始人 Micah Hill-Smith 和 George Cameron，讲解 Intelligence Index v5 的重建设计。</p>
+<p>🔗 <a href="https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/asbzsu207oc5dbczy6gewz3rx">https://cherzing.github.io/AIHOT/items/asbzsu207oc5dbczy6gewz3rx</a></p>]]></description>
+      <category>观点</category>
+      <pubDate>Fri, 04 Dec 2026 18:24:42 GMT</pubDate>
+      <guid isPermaLink="false">asbzsu207oc5dbczy6gewz3rx</guid>
+      <author>noreply@127.0.0.1 (Latent Space)</author>
+    </item>
+    <item>
+      <title><![CDATA[Google Research 提出 commitment tuning：无需标注推理轨迹即可训练推理模型]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/q8ihnptt3jdvkjoz8y8i7mlj1</link>
+      <description><![CDATA[<p>Google Research 提出 commitment tuning，用基于 Tsallis q-logarithm 的 JQlosses 损失族统一 SFT 与 RLVR，参数 q 在 0 到 1 之间调节每样本梯度放大。</p>
+<p>🔗 <a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/q8ihnptt3jdvkjoz8y8i7mlj1">https://cherzing.github.io/AIHOT/items/q8ihnptt3jdvkjoz8y8i7mlj1</a></p>]]></description>
+      <category>论文</category>
+      <pubDate>Fri, 04 Dec 2026 16:05:12 GMT</pubDate>
+      <guid isPermaLink="false">q8ihnptt3jdvkjoz8y8i7mlj1</guid>
+      <author>noreply@127.0.0.1 (Google Research)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI 与加州政府达成合作，向州和地方政府开放 ChatGPT Enterprise]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/cdq9ozok2ahhb92ia1arfesy8</link>
+      <description><![CDATA[<p>OpenAI for Government 宣布与加州政府达成全州合作协议，向州和地方政府工作人员提供 ChatGPT Enterprise。符合条件的加州州和地方机构可免每用户月度平台费，并获得 50% 用量折扣，无最低席位数或消费承诺；该合作是 OneGov 2.0 倡议的一部分，机构可通过加州 OpenAI 列表获取采购说明，并于 12 月 10 日参加信息网络研讨会。</p>
+<p>🔗 <a href="https://openai.com/index/expanding-ai-access-california-government">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/cdq9ozok2ahhb92ia1arfesy8">https://cherzing.github.io/AIHOT/items/cdq9ozok2ahhb92ia1arfesy8</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="false">cdq9ozok2ahhb92ia1arfesy8</guid>
+      <author>noreply@127.0.0.1 (OpenAI News)</author>
+    </item>
+    <item>
+      <title><![CDATA[DoorDash 披露 11 月遭自动化 AI 工具攻击的数据泄露事件]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/q6dycagmbac2ffou783sh3m5q</link>
+      <description><![CDATA[<p>DoorDash 披露 11 月遭网络攻击发生数据泄露，称黑客使用自动化 AI 工具入侵系统，泄露信息主要是姓名、邮箱、电话和配送地址，少数骑手的接单和推荐奖励信息也可能被访问。银行完整信息和密码未被获取，公司已修补系统并建议用户警惕钓鱼，无需修改密码。</p>
+<p>🔗 <a href="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/q6dycagmbac2ffou783sh3m5q">https://cherzing.github.io/AIHOT/items/q6dycagmbac2ffou783sh3m5q</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Fri, 04 Dec 2026 13:57:34 GMT</pubDate>
+      <guid isPermaLink="false">q6dycagmbac2ffou783sh3m5q</guid>
+      <author>noreply@127.0.0.1 (The Verge · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[TechCrunch 分析失控 AI 的最大障碍：算力付费]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/y13xu7wcpkn7k3d0s8jgcrmsw</link>
+      <description><![CDATA[<p>TechCrunch 分析认为，获取并支付算力是自主复制智能体（ARA）扩散的最大障碍。</p>
+<p>🔗 <a href="https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/y13xu7wcpkn7k3d0s8jgcrmsw">https://cherzing.github.io/AIHOT/items/y13xu7wcpkn7k3d0s8jgcrmsw</a></p>]]></description>
+      <category>观点</category>
+      <pubDate>Fri, 04 Dec 2026 13:00:00 GMT</pubDate>
+      <guid isPermaLink="false">y13xu7wcpkn7k3d0s8jgcrmsw</guid>
+      <author>noreply@127.0.0.1 (TechCrunch · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[The Verge 实测三种 AI 视频重取景技术，真假混合视频让辨别更难]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/k55cjf48c4n2qpfl5n959fc15</link>
+      <description><![CDATA[<p>The Verge 作者 Bo Moore 亲测并分析了三种让视频从假机位重取景的技术。</p>
+<p>🔗 <a href="https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/k55cjf48c4n2qpfl5n959fc15">https://cherzing.github.io/AIHOT/items/k55cjf48c4n2qpfl5n959fc15</a></p>]]></description>
+      <category>观点</category>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">k55cjf48c4n2qpfl5n959fc15</guid>
+      <author>noreply@127.0.0.1 (The Verge · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[Latent Space 深访 Lauren Tan 与 Matt Palmer 谈 Grok Bot 1.0]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/eh8ehh7xw29w36ps5x5u7la3a</link>
+      <description><![CDATA[<p>Latent Space 在 AI Engineer CODE 上访谈 Lauren Tan 和 Matt Palmer，深入介绍 Grok Bot 1.0 如何进入 Slack 线程和团队会议并在会后接手工作。</p>
+<p>🔗 <a href="https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/eh8ehh7xw29w36ps5x5u7la3a">https://cherzing.github.io/AIHOT/items/eh8ehh7xw29w36ps5x5u7la3a</a></p>]]></description>
+      <category>AI 产品</category>
+      <pubDate>Fri, 04 Dec 2026 04:16:07 GMT</pubDate>
+      <guid isPermaLink="false">eh8ehh7xw29w36ps5x5u7la3a</guid>
+      <author>noreply@127.0.0.1 (Latent Space)</author>
+    </item>
+    <item>
+      <title><![CDATA[Sierra 用 Codex 两天完成原需三个月的平台改造]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/wabigwr8t6qctoomavoy8bb90</link>
+      <description><![CDATA[<p>Sierra 工程师 Allen Chen 介绍团队如何用 Codex 构建内部 AI 平台 Pinecone：通过 Codex app server 接入其 agent harness，一周内跑通端到端云端智能体，上线三个月内超过 90% 员工使用。</p>
+<p>🔗 <a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/wabigwr8t6qctoomavoy8bb90">https://cherzing.github.io/AIHOT/items/wabigwr8t6qctoomavoy8bb90</a></p>]]></description>
+      <category>教程</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">wabigwr8t6qctoomavoy8bb90</guid>
+      <author>noreply@127.0.0.1 (OpenAI News)</author>
+    </item>
+    <item>
+      <title><![CDATA[Qwen4-35B-A3B 发布：原生多模态 MoE 模型，1M 上下文，Apache-2.0 开源]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/uln0ul07n19eq5g6x7u33rrwy</link>
+      <description><![CDATA[<p>阿里千问团队的 Qwen4-35B-A3B 在 Hugging Face 上发布，是原生多模态 MoE 模型，约 35B 主参数、每 token 约 3.8B 激活参数，另有约 20.5B PLE 参数，支持文本、图像和视频输入，1M token 上下文窗口，采用 Apache-2.0 许可。</p>
+<p>🔗 <a href="https://huggingface.co/blog/qwen4">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/uln0ul07n19eq5g6x7u33rrwy">https://cherzing.github.io/AIHOT/items/uln0ul07n19eq5g6x7u33rrwy</a></p>]]></description>
+      <category>AI 模型</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">uln0ul07n19eq5g6x7u33rrwy</guid>
+      <author>noreply@127.0.0.1 (Hugging Face Blog)</author>
+    </item>
+    <item>
+      <title><![CDATA[NVIDIA 网络高级副总裁 Gilad Shainer：网络把机架服务器连成“一台计算机”]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/pxnic4yvvac9em6s077mayj0n</link>
+      <description><![CDATA[<p>NVIDIA 网络高级副总裁 Gilad Shainer 在 GTC Washington, D.C. 演讲中提出，网络把服务器、GPU、DPU 等组件连成“一台计算机”。</p>
+<p>🔗 <a href="https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/pxnic4yvvac9em6s077mayj0n">https://cherzing.github.io/AIHOT/items/pxnic4yvvac9em6s077mayj0n</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Thu, 03 Dec 2026 23:53:06 GMT</pubDate>
+      <guid isPermaLink="false">pxnic4yvvac9em6s077mayj0n</guid>
+      <author>noreply@127.0.0.1 (NVIDIA Blog)</author>
+    </item>
+    <item>
+      <title><![CDATA[NVIDIA DSX 如何让数据中心像“调光器”一样与电网协同]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/npmnlpchjyfz7cqq1db2hgyyv</link>
+      <description><![CDATA[<p>NVIDIA 的 Vladimir Troy 和 Warren Barkley 在 GTC 华盛顿特区介绍 NVIDIA DSX 平台如何让数据中心根据电网信号灵活调节负载。</p>
+<p>🔗 <a href="https://blogs.nvidia.com/blog/grid-data-centers/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/npmnlpchjyfz7cqq1db2hgyyv">https://cherzing.github.io/AIHOT/items/npmnlpchjyfz7cqq1db2hgyyv</a></p>]]></description>
+      <category>AI 产品</category>
+      <pubDate>Thu, 03 Dec 2026 23:41:53 GMT</pubDate>
+      <guid isPermaLink="false">npmnlpchjyfz7cqq1db2hgyyv</guid>
+      <author>noreply@127.0.0.1 (NVIDIA Blog)</author>
+    </item>
+    <item>
+      <title><![CDATA[黄仁勋国会作证表现遭两党抨击，Warren 称其向国会撒谎]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/yqgyk9ezqc3dsr35rgpsk6ouy</link>
+      <description><![CDATA[<p>The Verge 作者 Elizabeth Lopatto 评论黄仁勋在参议院银行委员会的作证表现，认为他声称对 Nvidia 业务几乎不知情的证词难以自洽，且与此前业界称他不可或缺的叙事相矛盾。</p>
+<p>🔗 <a href="https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/yqgyk9ezqc3dsr35rgpsk6ouy">https://cherzing.github.io/AIHOT/items/yqgyk9ezqc3dsr35rgpsk6ouy</a></p>]]></description>
+      <category>观点</category>
+      <pubDate>Thu, 03 Dec 2026 23:15:00 GMT</pubDate>
+      <guid isPermaLink="false">yqgyk9ezqc3dsr35rgpsk6ouy</guid>
+      <author>noreply@127.0.0.1 (The Verge · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[AI 破解加密传闻持续发酵，Anthropic 研究实际影响有限]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/fw6qg1yp3att1v8wynkcot4u8</link>
+      <description><![CDATA[<p>The Verge 梳理近期 AI 威胁加密技术的传闻与实际进展。Anthropic 11 月 30 日发表的研究针对结构化格密码，提出的理论攻击需要大到无法在宇宙中容纳的量子计算机，对现有安全系统没有实际影响，RSA-2048 被破解的传闻也不实。</p>
+<p>🔗 <a href="https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/fw6qg1yp3att1v8wynkcot4u8">https://cherzing.github.io/AIHOT/items/fw6qg1yp3att1v8wynkcot4u8</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Thu, 03 Dec 2026 22:59:14 GMT</pubDate>
+      <guid isPermaLink="false">fw6qg1yp3att1v8wynkcot4u8</guid>
+      <author>noreply@127.0.0.1 (The Verge · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[Amazon 要求 AI 儿童玩具上架前通过增强安全合规审核]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/evzlb3r3ctf6cz6d40gih8k1q</link>
+      <description><![CDATA[<p>Amazon 开始要求 AI 儿童玩具在平台上架前通过增强安全合规预审。此前多项调查发现这类玩具向儿童分享危险或性露骨内容，尽管设有防护栏。</p>
+<p>🔗 <a href="https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/evzlb3r3ctf6cz6d40gih8k1q">https://cherzing.github.io/AIHOT/items/evzlb3r3ctf6cz6d40gih8k1q</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Thu, 03 Dec 2026 21:38:30 GMT</pubDate>
+      <guid isPermaLink="false">evzlb3r3ctf6cz6d40gih8k1q</guid>
+      <author>noreply@127.0.0.1 (Ars Technica · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[新泽西居民起诉 Microsoft 及合作方，称 DataOne 数据中心 24 小时噪音损害健康]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/bz491r3mhh2oksinxlb9mqogt</link>
+      <description><![CDATA[<p>新泽西州 Vineland 的居民对 Microsoft 及其合作方提起集体诉讼，称距离住宅不到一英里的 DataOne 数据中心产生 24 小时噪音和低频振动，导致失眠、头痛、房产贬值，受影响居民据称超过 10000 人。</p>
+<p>🔗 <a href="https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/bz491r3mhh2oksinxlb9mqogt">https://cherzing.github.io/AIHOT/items/bz491r3mhh2oksinxlb9mqogt</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Thu, 03 Dec 2026 18:39:06 GMT</pubDate>
+      <guid isPermaLink="false">bz491r3mhh2oksinxlb9mqogt</guid>
+      <author>noreply@127.0.0.1 (Ars Technica · AI)</author>
+    </item>
+    <item>
+      <title><![CDATA[NVIDIA Sam Stanwyck：超算、模拟与纠错突破加速量子计算时间线]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/m80dsg5uakfny38zg0r72lnkb</link>
+      <description><![CDATA[<p>NVIDIA 量子产品总监 Sam Stanwyck 在 GTC Washington, D.C. 上介绍加速计算如何从硬件与应用两端压缩量子计算时间线。NVIDIA Groq 3 LPX 系统用于量子纠错解码，在 Gross code 和 surface code 基准上胜过主流 FPGA，CUDA-Q QEC 在同一块 Blackwell GPU 上实现 6 倍解码吞吐量。</p>
+<p>🔗 <a href="https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/m80dsg5uakfny38zg0r72lnkb">https://cherzing.github.io/AIHOT/items/m80dsg5uakfny38zg0r72lnkb</a></p>]]></description>
+      <category>AI 产品</category>
+      <pubDate>Thu, 03 Dec 2026 17:43:50 GMT</pubDate>
+      <guid isPermaLink="false">m80dsg5uakfny38zg0r72lnkb</guid>
+      <author>noreply@127.0.0.1 (NVIDIA Blog)</author>
+    </item>
+    <item>
+      <title><![CDATA[Google 发布 MedGemma 2 开源医疗模型，支持原生工具调用]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/tcij2r6fc9hqxlppg5304f89u</link>
+      <description><![CDATA[<p>Google 宣布 MedGemma 2 正式可用，基于 Gemma 4 构建，面向医疗 AI 开发者，新增原生工具调用，可生成 SQL/FHIR 查询、编写临床评分代码并引用临床来源。</p>
+<p>🔗 <a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/tcij2r6fc9hqxlppg5304f89u">https://cherzing.github.io/AIHOT/items/tcij2r6fc9hqxlppg5304f89u</a></p>]]></description>
+      <category>AI 模型</category>
+      <pubDate>Thu, 03 Dec 2026 17:11:00 GMT</pubDate>
+      <guid isPermaLink="false">tcij2r6fc9hqxlppg5304f89u</guid>
+      <author>noreply@127.0.0.1 (Google Research)</author>
+    </item>
+    <item>
+      <title><![CDATA[NVIDIA 的 Rory Kelleher 在 GTC 华盛顿谈医疗 AI 智能体走向病床与实验室]]></title>
+      <link>https://cherzing.github.io/AIHOT/items/bysxfifo8wuia5e2skg93jvay</link>
+      <description><![CDATA[<p>NVIDIA 医疗与生命科学全球总监 Rory Kelleher 在 GTC 华盛顿站医疗专场介绍面向医疗领域的专用“超级智能体”及加速工具，包括 Parabricks、MONAI（超 1300 万次下载）、cuPotential（分子动力学加速最高 4x）和 CodonFM 5B 开放模型。</p>
+<p>🔗 <a href="https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/">阅读原文</a></p>
+<p>via MyHOT · <a href="https://cherzing.github.io/AIHOT/items/bysxfifo8wuia5e2skg93jvay">https://cherzing.github.io/AIHOT/items/bysxfifo8wuia5e2skg93jvay</a></p>]]></description>
+      <category>行业动态</category>
+      <pubDate>Thu, 03 Dec 2026 16:00:33 GMT</pubDate>
+      <guid isPermaLink="false">bysxfifo8wuia5e2skg93jvay</guid>
+      <author>noreply@127.0.0.1 (NVIDIA Blog)</author>
+    </item>
+  </channel>
+</rss>

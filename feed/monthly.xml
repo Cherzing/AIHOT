@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>MyHOT 月报</title>
+    <link>https://cherzing.github.io/AIHOT/monthly</link>
+    <description>MyHOT 每月 1 日 10:30（北京时间）发布的月报：整理自上月日报的大事，按栏目归类并附总述，保留最近 12 期。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://cherzing.github.io/AIHOT/feed/monthly.xml" rel="self" type="application/rss+xml" />
+    <ttl>360</ttl>
+    <generator>MyHOT (https://cherzing.github.io/AIHOT/agent)</generator>
+
+  </channel>
+</rss>
