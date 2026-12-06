@@ -1,0 +1,136 @@
+name: 静态发布
+
+# 在 GitHub Actions 里跑完一整轮「采集 → 模型处理 → 出刊」，把站点导出成静态文件，
+# 推到 Cloudflare Pages。不需要自己的服务器，也不需要自己的电脑。
+# 设置步骤见 docs/static-deploy.md。
+
+on:
+  schedule:
+    # 注意：GitHub 的 cron 一律按 UTC。
+    # 23:30 UTC = 北京 07:30 —— 这一轮要覆盖 08:00 的日报出刊，所以 worker 至少跑 45 分钟。
+    - cron: "30 23,7,15 * * *"
+  workflow_dispatch:
+    inputs:
+      worker_minutes:
+        description: "worker 最多跑多少分钟（首次导入建议 240）"
+        required: false
+        default: "45"
+
+# 同一时间只允许一轮，避免两个 runner 抢同一批队列任务。
+concurrency:
+  group: static-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  NODE_ENV: production
+  # 导出目标。抓取时用本地地址，导出后再替换成 PUBLIC_BASE。
+  SITE_URL: http://127.0.0.1:3000
+  API_BASE_URL: http://127.0.0.1:3001
+  AIHOT_DATA_DIR: /tmp/aihot-data
+  TRUST_PROXY: "false"
+  COLLECT_ENABLED: "true"
+  MODEL_CALLS_ENABLED: "true"
+  # Neon 免费层的连接数有限，别开太大。
+  DATABASE_POOL_MAX: "5"
+  # 排查问题时把这里调成 info；平时 warn 日志更短。
+  LOG_LEVEL: info
+  DATABASE_URL: ${{ secrets.DATABASE_URL }}
+  ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
+  SESSION_SECRET: ${{ secrets.SESSION_SECRET }}
+  IMG_PROXY_SIGN_SECRET: ${{ secrets.IMG_PROXY_SIGN_SECRET }}
+  LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+  LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+  LLM_MODEL: ${{ secrets.LLM_MODEL }}
+  EMBEDDING_BASE_URL: ${{ secrets.EMBEDDING_BASE_URL }}
+  EMBEDDING_API_KEY: ${{ secrets.EMBEDDING_API_KEY }}
+  EMBEDDING_MODEL: ${{ secrets.EMBEDDING_MODEL }}
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    # 单 job 上限 6 小时；留出余量，别正好卡 360。
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+
+      - name: 安装依赖
+        run: npm ci --no-audit --no-fund
+
+      - name: 构建网页
+        run: npm run build -w @aihot/web
+
+      - name: 数据库迁移与种子数据
+        run: |
+          node scripts/migrate.ts
+          node scripts/seed.ts
+
+      - name: 跑一轮流水线
+        env:
+          # 07:30 那一轮要一直活到 09:00（日报 08:00 出刊、运营摘要 09:00），所以跑 90 分钟；
+          # 另外两轮只有日常采集，45 分钟够。手动触发时用你填的值。
+          WORKER_MINUTES: ${{ inputs.worker_minutes || (startsWith(github.event.schedule, '30 23') && '90' || '45') }}
+        run: bash scripts/static/run-pipeline.sh
+
+      - name: 导出静态站点
+        run: node scripts/static/export.mjs
+        env:
+          PUBLIC_BASE: ${{ vars.PUBLIC_BASE }}
+
+      - name: 上传日志（失败时排查用）
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-logs
+          path: |
+            api.log
+            web.log
+            worker.log
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: 部署到 Cloudflare Pages
+        run: >
+          npx --yes wrangler@latest pages deploy out
+          --project-name="$CLOUDFLARE_PROJECT"
+          --branch=main
+          --commit-dirty=true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_PROJECT: ${{ vars.CLOUDFLARE_PROJECT }}
+
+      - name: 停止服务
+        if: always()
+        run: |
+          for f in .run/api.pid .run/web.pid; do
+            if [ -f "$f" ]; then
+              kill "$(cat "$f")" 2>/dev/null || true
+            fi
+          done
+
+      # GitHub 会在仓库 60 天没有活动后静默停掉定时任务。
+      # 这个仓库平时不提交代码，所以每月写一次时间戳保活。
+      - name: 保持仓库活跃
+        if: github.event_name == 'schedule'
+        run: |
+          set -euo pipefail
+          stamp=".github/keepalive"
+          month="$(date -u +%Y-%m)"
+          if [ -f "$stamp" ] && [ "$(cat "$stamp")" = "$month" ]; then
+            echo "本月已保活"
+            exit 0
+          fi
+          echo "$month" > "$stamp"
+          git config user.name "aihot-static-bot"
+          git config user.email "aihot-static-bot@users.noreply.github.com"
+          git add "$stamp"
+          git commit -m "keepalive ${month}"
+          git push
