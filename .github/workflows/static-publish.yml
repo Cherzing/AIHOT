@@ -41,6 +41,9 @@ env:
   ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
   SESSION_SECRET: ${{ secrets.SESSION_SECRET }}
   IMG_PROXY_SIGN_SECRET: ${{ secrets.IMG_PROXY_SIGN_SECRET }}
+  # 飞书内容推送：没配 webhook 时下面那步会跳过，目标也不会被打开。
+  FEISHU_CONTENT_PUSH_ENABLED: "true"
+  FEISHU_PUSH_WEBHOOK_URL: ${{ secrets.FEISHU_PUSH_WEBHOOK_URL }}
   # OpenCode Go 套餐的 OpenAI 兼容入口。网关要求带 x-opencode-session 头，见 LLM_EXTRA_HEADERS。
   LLM_BASE_URL: https://opencode.ai/inference/go/openai/v1
   LLM_MODEL: glm-5.3-flash
@@ -74,6 +77,11 @@ jobs:
         run: |
           node scripts/migrate.ts
           node scripts/seed.ts
+
+      # 静态站没有后台，没法点「设置 → 通知目的地」，这里直接打开飞书内容群。
+      - name: 启用飞书内容推送
+        if: env.FEISHU_PUSH_WEBHOOK_URL != ''
+        run: node scripts/static/enable-feishu.mjs
 
       - name: 跑一轮流水线
         env:
