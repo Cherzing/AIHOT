@@ -64,7 +64,8 @@ jobs:
           cache: npm
 
       - name: 安装依赖
-        run: npm ci --no-audit --no-fund
+        # NODE_ENV=production 会让 npm 跳过 devDependencies，而构建要 react-router、vite 这些，必须显式带上。
+        run: npm ci --include=dev --no-audit --no-fund
 
       - name: 构建网页
         run: npm run build -w @aihot/web
